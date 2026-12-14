@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student login</title>
+</head>
+ <body>
+     <form action="#" method="post">
+         <fieldset><legend>Student details</legend>
+         <p><label for="fullname">Fullname</label>
+         <input type="text" id="fullname" name="Fullname" placeholder="Grace Adeniyi" required></p>
+        <p><label for="email">Email</label>
+         <input type="email" id="email" name="email" placeholder="greatness122@gmail.com" required></p>
+         <p><label for="password">Password</label>
+         <input type="password" id="password" name="password" placeholder="************" required></p>
+             
+         </fieldset>
+        <fieldset><legend>Additional details</legend>
+            <p><label for="DOB">Date of birth</label>
+         <input type="Date" id="DOB" name="DOB" placeholder="mm/dd/yyyy" min="1900-01-01" max="2026-12-13" required></p>
+      <label for="Code">Choose a language:</label>
+      <select id="Code" name="language"><option value="">Select</option>
+      <option value="Html">HTML</option>
+      <option value="CSS">CSS</option>
+      <option value="JavaScript">JavaScript</option></select>
+      <p><input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I agree to the terms and conditions</label></p>
+      </fieldset>
+      <p><label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Enter your message here" maxlength="200"></textarea>
+      </p>
+      <p><button type="submit">Register</button></p>
+      <p><button type="reset">Reset</button></p>
+     </form>
+                                                                                                    </body>
