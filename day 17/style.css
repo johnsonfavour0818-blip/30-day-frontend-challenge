@@ -1,0 +1,49 @@
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+}
+
+.gallery .featured {
+    grid-column: span 1;
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    background-color: #3a47e8e0;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+@media (min-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar ul {
+        flex-direction: row;
+    }
+
+    .gallery .featured {
+        grid-column: span 2;
+    }
+}
+
+@media (min-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
