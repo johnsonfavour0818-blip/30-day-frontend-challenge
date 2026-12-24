@@ -1,0 +1,135 @@
+:root {
+    --primary: #1758b7;
+    --accent: #ffd52e;
+    --text: #1a1a1a;
+    --bg: #f4f4f4;
+    --font-main: "Roboto", sans-serif;
+}
+body {
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+h1 {
+text-align: center;
+background-color: Navy;
+color: var(--primary);
+padding: 25px;
+margin: 25px;
+font-family: "Playfair Display", serif;
+font-weight: 700;
+letter-spacing: 1px;
+}
+
+h2 {
+  color: #2c3e50;
+  text-align: center;
+  border-bottom: 2px solid;
+  padding: 3px;
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background-color: #2c3e50;
+ }
+ ul{
+ display: flex;
+ list-style: none;
+ gap: 10px;
+ }
+ a{
+   text-decoration: none;
+   color: white;
+}
+nav a:hover {
+    color: var(--text);
+    background-color: var(--accent);
+    padding: 8px;
+    border-radius: 5px;
+}
+nav a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+.card{
+    background: White;
+    color: black;
+    padding: 7px;
+    margin-top:15px ;
+}
+#main-title{
+    text-transform: uppercase;
+    background-color:Navy;
+    color: white;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th{
+    background: Navy;
+    color: white;
+}
+
+th, td{
+padding: 10px;    
+border: 1px solid lightgray;
+text-align: left;
+}
+.btn {
+    background-color: #1758b7;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.btn:hover {
+    background-color: #0b2a6b;
+}
+.btn:focus-visible {
+    outline: 3px solid #ffd52e;
+    outline-offset: 2px;
+}
+.btn:active {
+    transform: scale(0.97);
+}
+.font:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.font{
+    width: 320px;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 40px auto;
+    border: 1px solid #b8a18a;
+    background-color: #fff4e6;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+ .font p{
+    text-align: justify;
+}
+.font img {
+    display: block;
+    max-width: 100%;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
