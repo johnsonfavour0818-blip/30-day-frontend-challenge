@@ -1,40 +1,47 @@
 
 body {
     font-family: Arial, sans-serif;
+    background-color: white;
     text-align: center;
-    padding: 20px;
-    background-color: #f4f4f4;
+    padding: 30px;
 }
 
-h1, h2 {
-    color: #333;
+h1 {
+    color: teal;
+}
+
+p {
+    font-size: 18px;
 }
 
 button {
-    padding: 10px 20px;
-    margin: 5px;
-    border: none;
-    background-color: purple;
+    background-color: teal;
     color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
     cursor: pointer;
-    border-radius: 5px;
 }
 
-input {
-    padding: 10px;
-    margin: 8px;
-    border: 1px solid gray;
-    border-radius: 5px;
+ul {
+    list-style-position: inside;
+    padding: 0;
 }
 
-form {
-    margin-top: 15px;
+li {
+    margin: 10px;
 }
 
-.success {
-    color: green;
+img {
+    width: 200px;
+    margin-top: 20px;
 }
 
-.error {
-    color: red;
+.highlight {
+    color: purple;
+    background-color: lightyellow;
+}
+
+.dark {
+    background-color: lightblue;
 }
