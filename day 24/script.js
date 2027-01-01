@@ -1,50 +1,39 @@
 
-const display = document.querySelector("#display");
+document.addEventListener("DOMContentLoaded", function() {
 
-const addButton = document.querySelector("#addButton");
-const subtractButton = document.querySelector("#subtractButton");
-const resetButton = document.querySelector("#resetButton");
+    const heading = document.querySelector("h1");
+    const paragraph = document.querySelector("p");
+    const button = document.querySelector("#changeButton");
+    const list = document.querySelector("#myList");
+    const image = document.querySelector("#myImage");
 
-let count = 0;
+    heading.textContent = "Hello from JavaScript";
 
-addButton.addEventListener("click", function() {
-    count++;
-    display.textContent = count;
-});
+    paragraph.textContent = "I can now change webpage content using JavaScript.";
 
-subtractButton.addEventListener("click", function() {
-    count--;
-    display.textContent = count;
-});
+    heading.classList.add("highlight");
 
-resetButton.addEventListener("click", function() {
-    count = 0;
-    display.textContent = count;
-});
+    heading.style.fontSize = "30px";
 
-const nameInput = document.querySelector("#nameInput");
-const preview = document.querySelector("#preview");
+    heading.classList.remove("highlight");
 
-nameInput.addEventListener("input", function() {
-    preview.textContent = "Hello, " + nameInput.value + "!";
-});
+    heading.classList.toggle("highlight");
 
-const form = document.querySelector("#signupForm");
-const message = document.querySelector("#message");
+    image.setAttribute("alt", "A beautiful flower");
 
-form.addEventListener("submit", function(event) {
-    event.preventDefault();
+    const item1 = document.createElement("li");
+    item1.textContent = "Learning JavaScript";
 
-    const name = form.elements["name"].value.trim();
-    const email = form.elements["email"].value.trim();
+    const item2 = document.createElement("li");
+    item2.textContent = "Understanding the DOM";
 
-    if (name === "" || !email.includes("@")) {
-        message.textContent = "Please enter your name and a valid email.";
-        message.className = "error";
-    } else {
-        message.textContent = "Thanks, " + name + "! You are signed up.";
-        message.className = "success";
+    const item3 = document.createElement("li");
+    item3.textContent = "Building websites";
 
-        form.reset();
-    }
+    list.append(item1, item2, item3);
+
+    document.body.classList.toggle("dark");
+
+    button.textContent = "Mood Changed";
+
 });
